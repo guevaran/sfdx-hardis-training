@@ -8,7 +8,7 @@
 # App and JWT for preprod and main, and leaves integration and uat on this shortcut,
 # which a real project would not do.
 
-targetUsername: ""
-instanceUrl: ""
+targetUsername: "test-bjmwqnnn3khp@example.com"
+instanceUrl: "https://innovation-connect-2121-dev-ed.scratch.my.salesforce.com"
 
 mergeTargets: []
