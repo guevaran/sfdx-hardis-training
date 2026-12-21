@@ -11,4 +11,4 @@
 targetUsername: "test-bjmwqnnn3khp@example.com"
 instanceUrl: "https://innovation-connect-2121-dev-ed.scratch.my.salesforce.com"
 
-mergeTargets: []
+mergeTargets: [uat]
