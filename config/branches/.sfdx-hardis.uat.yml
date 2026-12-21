@@ -11,4 +11,4 @@
 targetUsername: "test-u9gi84fkejei@example.com"
 instanceUrl: "https://connect-flow-5032-dev-ed.scratch.my.salesforce.com"
 
-mergeTargets: [uat]
+mergeTargets: []
